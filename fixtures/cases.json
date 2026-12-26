@@ -4795,7 +4795,7 @@
     }
   },
   {
-    "id": "case-047",
+    "id": "case-048",
     "title": "An ellipsis stands in for omitted array items",
     "input": "{\"readings\":[12,18,...]}",
     "schema": null,
