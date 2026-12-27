@@ -4808,5 +4808,24 @@
     ],
     "provenance": "synthetic-representative",
     "notes": "The model abbreviated a longer series. Dropping the ellipsis would present an incomplete array as the full result, and replacing it with null would invent a reading."
+  },
+  {
+    "id": "case-049",
+    "title": "A literal block comment in a string beside a real comment",
+    "input": "{\"example\":\"a /* keep this */ + b\", /* model note */ \"valid\":true}",
+    "schema": null,
+    "expected": {
+      "example": "a /* keep this */ + b",
+      "valid": true
+    },
+    "expected_actions_include": [
+      "removed_block_comment"
+    ],
+    "tags": [
+      "comments",
+      "strings"
+    ],
+    "provenance": "synthetic-representative",
+    "notes": "Removing both comments would still produce valid JSON but would silently change the example."
   }
 ]
