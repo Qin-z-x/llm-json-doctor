@@ -4793,5 +4793,20 @@
       "emoji": "🚀",
       "literal": "\\u4f60"
     }
+  },
+  {
+    "id": "case-048",
+    "title": "An ellipsis stands in for omitted array items",
+    "input": "{\"readings\":[12,18,...]}",
+    "schema": null,
+    "expected_ok": false,
+    "expected_actions_include": [],
+    "tags": [
+      "truncation",
+      "ellipsis",
+      "array"
+    ],
+    "provenance": "synthetic-representative",
+    "notes": "The model abbreviated a longer series. Dropping the ellipsis would present an incomplete array as the full result, and replacing it with null would invent a reading."
   }
 ]
